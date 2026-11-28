@@ -1,0 +1,61 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* BOOKORA Brand Colours */
+:root {
+  --primary-color: #14213D;
+  --secondary-color: #D4A373;
+  --background-color: #FAF9F6;
+  --text-color:#333333;
+  --border-color:#EAEAEA;
+  --white: #FFFFFF;
+}
+
+/* HTML and BODY */
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Headings */
+h1,h2,h3,h4,h5,h6 {
+  font-family: sans-serif;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+/* images */
+img{
+  max-width: 100%;
+  display: block;
+}
+
+/* General Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Responsive Images and Layout */
+.home-page{
+  width: 100%;
+  overflow: hidden;
+}
